@@ -16,8 +16,8 @@ const formatDate = (value) =>
 const money = (value) =>
   new Intl.NumberFormat('en-US', {
     style: 'currency',
-    currency: '$',
-    maximumFractionDigits: 0,
+    currency: 'USD',
+    maximumFractionDigits: 2,
   }).format(Number(value || 0))
 
 const getStatusClass = (status) => {

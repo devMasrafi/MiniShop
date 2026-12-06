@@ -18,10 +18,10 @@ const getOrders = (result) =>
 const money = (value) =>
   new Intl.NumberFormat('en-US', {
     style: 'currency',
-    currency: '$',
-    maximumFractionDigits: 0,
+    currency: 'USD',
+    maximumFractionDigits: 2,
   }).format(Number(value || 0))
-
+  
 const formatDate = (value) =>
   value
     ? new Date(value).toLocaleDateString('en-US', {
