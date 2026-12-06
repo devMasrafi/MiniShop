@@ -16,7 +16,7 @@ const getOrders = (result) =>
   result?.orders || result?.data?.orders || []
 
 const money = (value) =>
-  new Intl.NumberFormat('en-BD', {
+  new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: '$',
     maximumFractionDigits: 0,
@@ -24,7 +24,7 @@ const money = (value) =>
 
 const formatDate = (value) =>
   value
-    ? new Date(value).toLocaleDateString('en-BD', {
+    ? new Date(value).toLocaleDateString('en-US', {
         day: 'numeric',
         month: 'short',
         year: 'numeric',

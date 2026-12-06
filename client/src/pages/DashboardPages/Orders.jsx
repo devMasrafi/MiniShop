@@ -22,7 +22,7 @@ const STATUS_STYLES = {
 }
 
 const formatMoney = (amount) =>
-  new Intl.NumberFormat('en', {
+  new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: 'USD',
     maximumFractionDigits: 2,
@@ -35,7 +35,7 @@ const formatDate = (date) => {
 
   if (Number.isNaN(parsedDate.getTime())) return '—'
 
-  return parsedDate.toLocaleDateString('en-BD', {
+  return parsedDate.toLocaleDateString('en-US', {
     day: 'numeric',
     month: 'short',
     year: 'numeric',

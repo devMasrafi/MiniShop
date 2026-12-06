@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router"
 import { apiFetch } from "../../utils/api"
 
 const money = (value) =>
-  new Intl.NumberFormat('en-BD', {
+  new Intl.NumberFormat('en-US', {
     style: 'currency',
     currency: '$',
     maximumFractionDigits: 0,
@@ -12,7 +12,7 @@ const money = (value) =>
 
 const formatDate = (value) =>
   value
-    ? new Date(value).toLocaleString('en-BD', {
+    ? new Date(value).toLocaleString('en-US', {
         dateStyle: 'medium',
         timeStyle: 'short',
       })
