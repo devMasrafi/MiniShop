@@ -33,7 +33,7 @@ const OverView = () => {
       {/* Metrics and revenue chart */}
       <section className="flex min-w-0 flex-col gap-6 xl:flex-row">
         {/* Metric cards */}
-        <div className="flex min-w-0 flex-col gap-4 xl:w-[420px] xl:shrink-0">
+        <div className="flex min-w-0 flex-col gap-4 xl:w-105 xl:shrink-0">
           <div className="border-border overflow-hidden rounded-2xl border bg-white">
             <MetricCard
               mainData="2450"
@@ -67,7 +67,7 @@ const OverView = () => {
         </div>
 
         {/* Revenue chart panel */}
-        <div className="border-border flex min-h-[320px] min-w-0 flex-1 flex-col rounded-2xl border bg-white p-5 sm:p-6">
+        <div className="border-border flex min-h-80 min-w-0 flex-1 flex-col rounded-2xl border bg-white p-5 sm:p-6">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
               <h2 className="text-inc text-lg font-semibold">
